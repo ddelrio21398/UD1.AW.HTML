@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercici 7</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            font-size: 12px;
+        }
+
+        .principal {
+            width: 520px;
+            table-layout: fixed;
+            border-collapse: collapse;
+        }
+
+        td {
+            border: 2px solid white;
+            padding: 3px;
+            vertical-align: top;
+        }
+
+        h3 {
+            font-size: 13px;
+            margin: 3px 0;
+        }
+
+        /* FORMULARI */
+        .formulari {
+            background-color: blue;
+            width: 32%;
+            text-align: center;
+        }
+
+        .formulari input[type="text"] {
+            width: 55px;
+            box-sizing: border-box;
+        }
+
+        .formulari input[type="checkbox"],
+        .formulari input[type="radio"] {
+            width: auto;
+        }
+
+        .formulari select {
+            width: 75px;
+            font-size: 10px;
+        }
+
+        .formulari button {
+            font-size: 10px;
+        }
+
+        /* ESTILS DE LLETRES */
+        .vermell {
+            background-color: red;
+            height: 65px;
+            padding: 3px;
+        }
+
+        .vermell h3 {
+            text-align: center;
+        }
+
+        .vermell p {
+            margin: 3px 0;
+        }
+
+        /* ENLLAÇOS */
+        .blanc {
+            background-color: #eeeeee;
+            text-align: center;
+            height: 35px;
+            padding: 3px;
+        }
+
+        .blanc h3 {
+            margin: 0 0 5px;
+        }
+
+        .blanc a {
+            color: #755078;
+        }
+
+        /* TAULA PETITA */
+        .groc {
+            background-color: yellow;
+            height: 165px;
+            text-align: center;
+        }
+
+        .taula-petita {
+            width: auto;
+            margin: 3px auto;
+            border-collapse: collapse;
+        }
+
+        .taula-petita td {
+            border: 1px solid black;
+            padding: 1px 3px;
+            height: 12px;
+        }
+
+        /* LLISTA ORDENADA */
+        .rosa {
+            background-color: #ff0050;
+            width: 34%;
+            height: 100px;
+        }
+
+        .rosa ol {
+            padding-left: 25px;
+            margin-top: 8px;
+        }
+
+        /* LLISTA DESORDENADA */
+        .verd {
+            background-color: #00f45a;
+            width: 34%;
+            height: 100px;
+        }
+
+        .verd h3 {
+            margin-top: 25px;
+        }
+
+        .verd ul {
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        /* IMATGE */
+        .lila {
+            background-color: #5900ff;
+            text-align: center;
+            height: 65px;
+            padding: 2px;
+        }
+
+        .imatge {
+            width: 108px;
+            height: 42px;
+            display: block;
+            margin: 5px auto 0;
+        }
+
+        /* CODI FONT */
+        .gris {
+            background-color: #b6c7d6;
+            text-align: center;
+            height: 25px;
+            vertical-align: middle;
+            padding: 2px;
+        }
+
+        .gris h3 {
+            margin: 0 0 3px;
+        }
+
+        .codi {
+            font-size: 9px;
+        }
+    </style>
+</head>
+
+<body>
+
+<table class="principal">
+
+    <tr>
+        <td class="formulari" rowspan="2">
+            <h3>Formulari</h3>
+
+            <form>
+                Nom: <input type="text"><br>
+                P: <input type="text"><br>
+                SQR: <input type="text"><br>
+
+                Professor:
+                <input type="checkbox"> Educació
+                <input type="checkbox"> Treball<br>
+
+                Estat Civil:
+                <input type="radio" name="estat"> Sí
+                <input type="radio" name="estat"> No<br>
+
+                Edat:
+                <select>
+                    <option>Entre 16 i 20</option>
+                </select><br>
+
+                <button type="button">Enviar</button>
+                <button type="reset">Borrar</button>
+            </form>
+        </td>
+
+        <td class="vermell" colspan="2">
+            <h3>Aquí provar tots els estils de lletres</h3>
+
+            <p>
+                <b>Negreta</b>
+                <i>Itàlica</i>
+                <u>marcada</u>
+                <strong>Destacada</strong>
+                "Entre cometes"
+                <small>Lletra petita</small>
+                <b>Remarcada</b>
+                <code>loge</code>
+                = 1; m²
+            </p>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="blanc" colspan="2">
+            <h3>Aquí provar tots els tipus d'enllaços</h3>
+
+            <a href="#">Tornar al menu</a> |
+            <a href="#">Tornar a la Taula A</a> |
+            <a href="https://www.google.com">Google</a> |
+            <a href="#">Calendari</a>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="groc">
+            <h3>Inserirem un altre taula</h3>
+
+            Taula<br>
+            Prova
+
+            <table class="taula-petita">
+                <tr>
+                    <td>A</td>
+                    <td>B</td>
+                    <td>C</td>
+                    <td>D</td>
+                </tr>
+
+                <tr>
+                    <td>E</td>
+                    <td></td>
+                    <td></td>
+                    <td>F</td>
+                </tr>
+
+                <tr>
+                    <td>H</td>
+                    <td>I</td>
+                    <td>G</td>
+                    <td>J</td>
+                </tr>
+            </table>
+        </td>
+
+        <td class="rosa">
+            <h3>Exemple de llistes ordenades</h3>
+
+            <ol>
+                <li>Aplicacions Web</li>
+                <li>Sistemes operatius en xarxa</li>
+                <li>Seguretat</li>
+                <li>Bases de dades</li>
+            </ol>
+        </td>
+
+        <td class="verd">
+            <h3>Exemple de llistes desordenades</h3>
+
+            <ul>
+                <li>Aplicacions Web</li>
+                <li>Sistemes operatius en xarxa</li>
+                <li>Seguretat</li>
+                <li>Bases de dades</li>
+            </ul>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="lila" colspan="3">
+            <h3>Imatge</h3>
+
+            <img
+                class="imatge"
+                src="https://dummyimage.com/108x42/222/777.png&text=Imatge"
+                alt="Imatge">
+        </td>
+    </tr>
+
+    <tr>
+        <td class="gris" colspan="3">
+            <h3>Aquí hi anirà el codi font</h3>
+
+            <span class="codi">
+                function comprovar() {
+                if (document.f1.nom.value=="")
+                {alert("Això no pot ser!"); return 0;}
+                }
+            </span>
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>
